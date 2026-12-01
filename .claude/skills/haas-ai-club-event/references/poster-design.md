@@ -15,21 +15,54 @@ assets there are the official ones. Use them rather than recreating logos.
 - Panels may show an industry layer per company (Memory / Model / Agents / Chips).
 - Headshots: all speakers or none - keep it consistent across the poster.
 
-## Layout
+## Layout (standard format, approved 2026-11-30)
 
-- Logo small, at the top, between two circles.
-- Header and sub-headers moved up; date + venue given breathing room.
-- Bottom half in two columns: QR code on the right, logos/photos of who is
-  involved on the left (speaker photo + company logos for a talk; partner club
-  logo for a mixer; "Speakers from" + company logos for a summit).
-- QR codes square and aligned across the set, generated only from the VERIFIED
-  public RSVP link (see campusgroups-event.md for the draft-first sequence).
-- Fonts: Roboto default; Quicksand as the alternate option.
-- Spacing (standing rule): more padding between the description and the yellow
-  divider line; less padding between the title and the date/venue lines.
-- Promo lines (e.g. venue perk + "Limited spots") merge into one block, same
-  font, slightly smaller, no extra padding between them. Short punchy hooks
-  over descriptive taglines. Make it tasteful.
+The organizer picked the AI & Mental Health panel poster as the house format and
+asked that every poster follow it ("I love the flow"). Top to bottom:
+
+1. Club seal, centered, small, with the two gold dots on either side. No
+   corner circles.
+2. "HAAS AI CLUB" centered under the logo (Quicksand Bold, letter-spaced,
+   navy), with a visible gap before the title.
+3. Big title, centered. Event title only: no speaker names in it, and no
+   "Lunch and Learn" label. Same style for every event (for example "Building
+   Agents at Decagon").
+4. Subtitle (semi-title), centered, one or two lines, muted blue.
+5. Short gold rounded line (the line break).
+6. Three lines, centered as a block: date, time, location, each with a small
+   classic icon (calendar, clock, pin) in navy and gold, icons in one aligned
+   column. Always show the location, even when the room is only requested.
+   Building without a room is fine when the organizer says so.
+7. Bottom half, two columns. Left: gold label (SPEAKER, SPEAKERS or PANELISTS)
+   then the people. Right: gold "RSVP" label in the same style, then the QR.
+   No caption under the QR, no "Scan to RSVP", no "Free RSVP" anywhere.
+
+Measured spec (1080x1350 canvas, 4:5; Quicksand throughout, per the
+organizer's standing rule that Quicksand is the font for every club poster):
+
+- Background cream (248,243,232); navy (18,49,79); muted blue (61,88,118);
+  gold (253,181,21); label gold (185,138,0).
+- Title Bold 94 (shrink only if wider than ~950 px). Subtitle Regular 34.
+  Date/time/location Medium 44, 62 px line pitch. Labels Bold 26, letter-spaced.
+- Gold line 340 x 8, centered.
+- Headshots are circles with a 4 px gold ring. Multi-speaker: 110 px photo, name
+  Medium 32, bio Regular 24 beside it, 136 px pitch. QR 280 x 280 at x=696.
+
+Solo speaker layout (rule for every single presenter): large headshot (about
+180 px), name large (Medium 44) right next to the photo, and three bullet
+points below (gold dots, Regular 24) saying who they are. Two or more
+speakers use the multi-speaker layout above.
+
+Co-sponsors, when there are any, go at the very bottom as a centered
+"Co-sponsored by <name>" line (logo row when official logos are available; see
+the AI Risk series pattern below).
+
+Other rules that still apply: QR codes only from the VERIFIED public RSVP link
+(see campusgroups-event.md); room number on the poster; speaker names carry
+class year for students; headshots all or none; promo lines merge into one
+block. Superseded by the standard format: the old "logo between two circles"
+layout, the yellow divider line below the description, the Roboto default font
+and the "Free RSVP" line.
 
 ## Process
 
